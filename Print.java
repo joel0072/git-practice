@@ -1,0 +1,5 @@
+public class Print {
+    public Print (String msg){
+        System.out.println(msg);
+    }
+}
